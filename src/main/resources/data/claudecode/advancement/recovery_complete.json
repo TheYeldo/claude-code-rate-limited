@@ -1,0 +1,27 @@
+{
+  "parent": "claudecode:rate_limited",
+  "criteria": {
+    "recovery_complete": {
+      "trigger": "claudecode:recovery_complete"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.claudecode.recovery_complete.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "count": 1,
+      "id": "claudecode:claude_terminal"
+    },
+    "title": {
+      "translate": "advancements.claudecode.recovery_complete.title"
+    }
+  },
+  "requirements": [
+    [
+      "recovery_complete"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

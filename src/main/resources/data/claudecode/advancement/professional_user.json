@@ -1,0 +1,37 @@
+{
+  "parent": "claudecode:first_prompt",
+  "criteria": {
+    "claude_book_ii": {
+      "trigger": "claudecode:claude_book_obtained",
+      "conditions": {
+        "min_level": 2
+      }
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.claudecode.professional_user.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "components": {
+        "minecraft:stored_enchantments": {
+          "levels": {
+            "claudecode:claude_code": 2
+          }
+        }
+      },
+      "count": 1,
+      "id": "minecraft:enchanted_book"
+    },
+    "title": {
+      "translate": "advancements.claudecode.professional_user.title"
+    }
+  },
+  "requirements": [
+    [
+      "claude_book_ii"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

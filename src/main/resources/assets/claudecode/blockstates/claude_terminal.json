@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "active=false": {
+      "model": "claudecode:block/claude_terminal"
+    },
+    "active=true": {
+      "model": "claudecode:block/claude_terminal"
+    }
+  }
+}

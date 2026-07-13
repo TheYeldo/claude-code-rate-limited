@@ -1,0 +1,26 @@
+{
+  "parent": "claudecode:root",
+  "criteria": {
+    "rate_limited": {
+      "trigger": "claudecode:rate_limited"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.claudecode.rate_limited.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "minecraft:barrier"
+    },
+    "title": {
+      "translate": "advancements.claudecode.rate_limited.title"
+    }
+  },
+  "requirements": [
+    [
+      "rate_limited"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

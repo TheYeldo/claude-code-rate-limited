@@ -1,0 +1,32 @@
+{
+  "parent": "claudecode:recovery_complete",
+  "criteria": {
+    "tokens_spent": {
+      "trigger": "claudecode:tokens_spent",
+      "conditions": {
+        "total": {
+          "min": 10000
+        }
+      }
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.claudecode.token_economy.description"
+    },
+    "frame": "challenge",
+    "icon": {
+      "count": 1,
+      "id": "minecraft:emerald"
+    },
+    "title": {
+      "translate": "advancements.claudecode.token_economy.title"
+    }
+  },
+  "requirements": [
+    [
+      "tokens_spent"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

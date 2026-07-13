@@ -1,0 +1,23 @@
+{
+  "anvil_cost": 4,
+  "description": {
+    "translate": "enchantment.claudecode.claude_code"
+  },
+  "effects": {},
+  "max_cost": {
+    "base": 60,
+    "per_level_above_first": 25
+  },
+  "max_level": 3,
+  "min_cost": {
+    "base": 10,
+    "per_level_above_first": 15
+  },
+  "primary_items": "#claudecode:claude_code_enchantable",
+  "slots": [
+    "mainhand",
+    "armor"
+  ],
+  "supported_items": "#claudecode:claude_code_enchantable",
+  "weight": 2
+}

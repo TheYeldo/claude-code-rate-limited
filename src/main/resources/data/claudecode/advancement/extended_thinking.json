@@ -1,0 +1,26 @@
+{
+  "parent": "claudecode:first_prompt",
+  "criteria": {
+    "extended_thinking": {
+      "trigger": "claudecode:extended_thinking_used"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.claudecode.extended_thinking.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "minecraft:amethyst_shard"
+    },
+    "title": {
+      "translate": "advancements.claudecode.extended_thinking.title"
+    }
+  },
+  "requirements": [
+    [
+      "extended_thinking"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

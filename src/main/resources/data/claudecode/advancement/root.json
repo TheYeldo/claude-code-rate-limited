@@ -1,0 +1,38 @@
+{
+  "criteria": {
+    "claude_book": {
+      "trigger": "claudecode:claude_book_obtained",
+      "conditions": {
+        "min_level": 1
+      }
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "background": "minecraft:textures/gui/advancements/backgrounds/stone.png",
+    "description": {
+      "translate": "advancements.claudecode.root.description"
+    },
+    "icon": {
+      "components": {
+        "minecraft:stored_enchantments": {
+          "levels": {
+            "claudecode:claude_code": 1
+          }
+        }
+      },
+      "count": 1,
+      "id": "minecraft:enchanted_book"
+    },
+    "show_toast": false,
+    "title": {
+      "translate": "advancements.claudecode.root.title"
+    }
+  },
+  "requirements": [
+    [
+      "claude_book"
+    ]
+  ],
+  "sends_telemetry_event": false
+}
